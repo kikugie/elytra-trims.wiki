@@ -1,4 +1,3 @@
-# Home
 If you want to add compatibility with Elytra Trims to your mod [ElytraTrimsAPI](https://github.com/kikugie/elytra-trims/blob/kotlin/src/main/java/dev/kikugie/elytratrims/api/ElytraTrimsAPI.java) class has several methods for common compatibility functions.
 
 ## Importing Elytra Trims
