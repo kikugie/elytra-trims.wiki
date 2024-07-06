@@ -30,7 +30,7 @@ public class ElytraFeatureRendererMixin {
     }
 }
 ```
-This code, will be compatible with all Elytra Trims features. (And other mods too!)
+This code will be compatible with all Elytra Trims features. (And other mods too!)
 
 ## Rendering trims (and other features)
 In case you need the custom `FeatureRenderer` implementation, use `ElytraTrimsAPI.renderFeatures()` after you have rendered your model. Remember to check if mod id "elytratrims" is loaded before calling the method. If it's set up this way, player's client won't crash if they don't have Elytra Trims installed.
